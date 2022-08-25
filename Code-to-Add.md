@@ -1,6 +1,6 @@
 Add the following to create a new route with some JSON data:
 
-``JS
+```javascript
 router.get("/dogs", (req, res) => {
     var dogJson = [
       { name: "Fido", breed: "Border Terrier", childFriendly: true },
@@ -13,5 +13,5 @@ router.get("/dogs", (req, res) => {
       dogs: dogJson
     });
   });
-``
+```
 
